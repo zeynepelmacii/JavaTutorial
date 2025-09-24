@@ -1,0 +1,20 @@
+# 1️⃣ Git’i başlat (lokalde)
+git init
+# Bu klasörü git repository’si haline getirir.
+
+# 2️⃣ Tüm dosyaları ekle
+git add .
+# '.' ile tüm dosyalar staging area’ya eklenir. Tek tek eklemek istersen git add <dosyaAdi>
+
+# 3️⃣ Commit oluştur
+git commit -m "Initial commit"
+# Dosyaları kaydeder ve kısa bir açıklama ekler.
+
+# 4️⃣ Remote repository ekle
+git remote add origin https://github.com/kullaniciAdi/JavaTutorial.git
+# GitHub’daki repoyu local repository ile bağlar.
+
+# 5️⃣ Branch adını main yap ve push et
+git branch -M main
+git push -u origin main
+# Commitleri GitHub’a yükler. '-u origin main' ile upstream branch ayarlanır.
